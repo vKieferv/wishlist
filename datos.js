@@ -702,7 +702,7 @@ window.DATOS = {
       "nombre": "NieR:Automata™",
       "descripcion": "NieR: Automata narra la historia de los androides 2B, 9S y A2, que luchan para recuperar el mundo distópico dirigido por las máquinas que han invadido unas poderosas formas de vida mecánicas.",
       "nota": "Se regala desde Steam.",
-      "precio": 11720,
+      "precio": 29300,
       "moneda": "CLP",
       "link": "https://store.steampowered.com/app/524220/NieRAutomata",
       "tienda": "store.steampowered.com",
@@ -758,7 +758,7 @@ window.DATOS = {
       "moneda": "CLP",
       "link": "https://store.steampowered.com/app/4163270/Half_Grip",
       "tienda": "store.steampowered.com",
-      "foto": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4163270/685a8d0b597f94086c47ae232ddac87e6d12d2fc/header.jpg?t=1796170772"
+      "foto": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4163270/685a8d0b597f94086c47ae232ddac87e6d12d2fc/header.jpg?t=1796303973"
     },
     {
       "id": "steam-4530370",
@@ -788,7 +788,7 @@ window.DATOS = {
       "foto": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1422450/aa249c5e8cc8f90941bd1dbdc311773cd1afe065/header.jpg?t=1790716179"
     }
   ],
-  "actualizado": "2026-12-02T09:36:36.010Z",
+  "actualizado": "2026-12-03T13:59:13.050Z",
   "steam": {
     "vanity": "Kiefer__",
     "steamid": "76561198955067379",
