@@ -670,26 +670,13 @@ window.DATOS = {
       "envio": 0
     },
     {
-      "id": "steam-1091500",
-      "fuente": "steam",
-      "categoria": "juegos",
-      "nombre": "Cyberpunk 2077",
-      "descripcion": "Cyberpunk 2077 es un RPG de aventura y acción de mundo abierto ambientado en el futuro sombrío de Night City, una peligrosa megalópolis obsesionada con el poder, el glamur y las incesantes…",
-      "nota": "Se regala desde Steam.",
-      "precio": 11999,
-      "moneda": "CLP",
-      "link": "https://store.steampowered.com/app/1091500/Cyberpunk_2077",
-      "tienda": "store.steampowered.com",
-      "foto": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1091500/48a93d6445a67520ea49833c93dae8f2e68fc540/header_alt_assets_9.jpg?t=1794474878"
-    },
-    {
       "id": "steam-526870",
       "fuente": "steam",
       "categoria": "juegos",
       "nombre": "Satisfactory",
       "descripcion": "Satisfactory es un juego de creación de fábricas de mundo abierto en primera persona con toques de exploración y combate.",
       "nota": "Se regala desde Steam.",
-      "precio": 19000,
+      "precio": 13300,
       "moneda": "CLP",
       "link": "https://store.steampowered.com/app/526870/Satisfactory",
       "tienda": "store.steampowered.com",
@@ -706,7 +693,7 @@ window.DATOS = {
       "moneda": "CLP",
       "link": "https://store.steampowered.com/app/524220/NieRAutomata",
       "tienda": "store.steampowered.com",
-      "foto": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/524220/header.jpg?t=1793890935"
+      "foto": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/524220/header.jpg?t=1796386144"
     },
     {
       "id": "steam-1478500",
@@ -728,7 +715,7 @@ window.DATOS = {
       "nombre": "Half-Life: Alyx",
       "descripcion": "Half-Life: Alyx es el regreso de Valve en realidad virtual a la serie Half-Life. Es la historia de una lucha imposible contra una cruel raza alienígena conocida como la Alianza que se desarrolla…",
       "nota": "Se regala desde Steam.",
-      "precio": 37499,
+      "precio": 9375,
       "moneda": "CLP",
       "link": "https://store.steampowered.com/app/546560/HalfLife_Alyx",
       "tienda": "store.steampowered.com",
@@ -786,9 +773,22 @@ window.DATOS = {
       "link": "https://store.steampowered.com/app/1422450/Deadlock",
       "tienda": "store.steampowered.com",
       "foto": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1422450/aa249c5e8cc8f90941bd1dbdc311773cd1afe065/header.jpg?t=1790716179"
+    },
+    {
+      "id": "steam-239820",
+      "fuente": "steam",
+      "categoria": "juegos",
+      "nombre": "Game Dev Tycoon",
+      "descripcion": "In Game Dev Tycoon you replay the history of the gaming industry by starting your own video game development company in the 80s. Create best selling games.",
+      "nota": "",
+      "precio": 2080,
+      "moneda": "CLP",
+      "link": "https://store.steampowered.com/app/239820/Game_Dev_Tycoon",
+      "tienda": "store.steampowered.com",
+      "foto": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/239820/header.jpg?t=1762193894"
     }
   ],
-  "actualizado": "2026-12-03T13:59:13.050Z",
+  "actualizado": "2026-12-04T19:58:32.427Z",
   "steam": {
     "vanity": "Kiefer__",
     "steamid": "76561198955067379",
