@@ -781,14 +781,14 @@ window.DATOS = {
       "nombre": "Game Dev Tycoon",
       "descripcion": "In Game Dev Tycoon you replay the history of the gaming industry by starting your own video game development company in the 80s. Create best selling games.",
       "nota": "",
-      "precio": 2080,
+      "precio": 5200,
       "moneda": "CLP",
       "link": "https://store.steampowered.com/app/239820/Game_Dev_Tycoon",
       "tienda": "store.steampowered.com",
       "foto": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/239820/header.jpg?t=1762193894"
     }
   ],
-  "actualizado": "2026-12-04T19:58:32.427Z",
+  "actualizado": "2026-12-05T19:37:36.405Z",
   "steam": {
     "vanity": "Kiefer__",
     "steamid": "76561198955067379",
