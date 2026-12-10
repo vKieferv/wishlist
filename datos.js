@@ -715,7 +715,7 @@ window.DATOS = {
       "nombre": "Half-Life: Alyx",
       "descripcion": "Half-Life: Alyx es el regreso de Valve en realidad virtual a la serie Half-Life. Es la historia de una lucha imposible contra una cruel raza alienígena conocida como la Alianza que se desarrolla…",
       "nota": "Se regala desde Steam.",
-      "precio": 9375,
+      "precio": 37499,
       "moneda": "CLP",
       "link": "https://store.steampowered.com/app/546560/HalfLife_Alyx",
       "tienda": "store.steampowered.com",
@@ -788,7 +788,7 @@ window.DATOS = {
       "foto": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/239820/header.jpg?t=1762193894"
     }
   ],
-  "actualizado": "2026-12-08T22:41:38.480Z",
+  "actualizado": "2026-12-10T01:51:29.552Z",
   "steam": {
     "vanity": "Kiefer__",
     "steamid": "76561198955067379",
