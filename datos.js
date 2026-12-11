@@ -702,7 +702,7 @@ window.DATOS = {
       "nombre": "Big Walk",
       "descripcion": "Pasa el rato con tus amigos y perdeos en un mundo enorme. Una caminata cooperativa en línea de los creadores de Untitled Goose Game.",
       "nota": "Se regala desde Steam.",
-      "precio": 10500,
+      "precio": 7875,
       "moneda": "CLP",
       "link": "https://store.steampowered.com/app/1478500/Big_Walk",
       "tienda": "store.steampowered.com",
@@ -788,7 +788,7 @@ window.DATOS = {
       "foto": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/239820/header.jpg?t=1762193894"
     }
   ],
-  "actualizado": "2026-12-10T01:51:29.552Z",
+  "actualizado": "2026-12-11T04:53:54.594Z",
   "steam": {
     "vanity": "Kiefer__",
     "steamid": "76561198955067379",
