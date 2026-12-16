@@ -745,7 +745,7 @@ window.DATOS = {
       "moneda": "CLP",
       "link": "https://store.steampowered.com/app/4163270/Half_Grip",
       "tienda": "store.steampowered.com",
-      "foto": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4163270/685a8d0b597f94086c47ae232ddac87e6d12d2fc/header.jpg?t=1796303973"
+      "foto": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4163270/685a8d0b597f94086c47ae232ddac87e6d12d2fc/header.jpg?t=1797345633"
     },
     {
       "id": "steam-4530370",
@@ -788,7 +788,7 @@ window.DATOS = {
       "foto": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/239820/header.jpg?t=1762193894"
     }
   ],
-  "actualizado": "2026-12-15T09:00:12.455Z",
+  "actualizado": "2026-12-16T05:18:43.098Z",
   "steam": {
     "vanity": "Kiefer__",
     "steamid": "76561198955067379",
