@@ -788,7 +788,7 @@ window.DATOS = {
       "foto": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/239820/header.jpg?t=1762193894"
     }
   ],
-  "actualizado": "2026-12-16T05:18:43.098Z",
+  "actualizado": "2026-12-16T20:29:24.559Z",
   "steam": {
     "vanity": "Kiefer__",
     "steamid": "76561198955067379",
