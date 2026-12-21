@@ -799,9 +799,35 @@ window.DATOS = {
       "link": "https://store.steampowered.com/app/667600/Sky_Force_Reloaded",
       "tienda": "store.steampowered.com",
       "foto": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/667600/header.jpg?t=1667207993"
+    },
+    {
+      "id": "steam-362890",
+      "fuente": "steam",
+      "categoria": "juegos",
+      "nombre": "Black Mesa",
+      "descripcion": "Revive Half-Life.",
+      "nota": "",
+      "precio": 1575,
+      "moneda": "CLP",
+      "link": "https://store.steampowered.com/app/362890/Black_Mesa",
+      "tienda": "store.steampowered.com",
+      "foto": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/362890/d22022298f9f7ec3ee6b3e13d9249ff4a9b77008/header.jpg?t=1797719492"
+    },
+    {
+      "id": "steam-3717330",
+      "fuente": "steam",
+      "categoria": "juegos",
+      "nombre": "Yakuza Kiwami",
+      "descripcion": "Revela una conspiración de 10 000 millones de yenes en el barrio rojo de Tokio. Tus puños y una determinación inquebrantable te harán leyenda.",
+      "nota": "",
+      "precio": 1899,
+      "moneda": "CLP",
+      "link": "https://store.steampowered.com/app/3717330/Yakuza_Kiwami",
+      "tienda": "store.steampowered.com",
+      "foto": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3717330/07bf98df23eb154febbf878a79ff02b915b6cc43/header.jpg?t=1796997636"
     }
   ],
-  "actualizado": "2026-12-20T16:25:49.800Z",
+  "actualizado": "2026-12-21T20:30:11.604Z",
   "steam": {
     "vanity": "Kiefer__",
     "steamid": "76561198955067379",
