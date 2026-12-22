@@ -801,19 +801,6 @@ window.DATOS = {
       "foto": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/667600/header.jpg?t=1667207993"
     },
     {
-      "id": "steam-362890",
-      "fuente": "steam",
-      "categoria": "juegos",
-      "nombre": "Black Mesa",
-      "descripcion": "Revive Half-Life.",
-      "nota": "",
-      "precio": 1575,
-      "moneda": "CLP",
-      "link": "https://store.steampowered.com/app/362890/Black_Mesa",
-      "tienda": "store.steampowered.com",
-      "foto": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/362890/d22022298f9f7ec3ee6b3e13d9249ff4a9b77008/header.jpg?t=1797719492"
-    },
-    {
       "id": "steam-3717330",
       "fuente": "steam",
       "categoria": "juegos",
@@ -827,7 +814,7 @@ window.DATOS = {
       "foto": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3717330/07bf98df23eb154febbf878a79ff02b915b6cc43/header.jpg?t=1796997636"
     }
   ],
-  "actualizado": "2026-12-21T20:30:11.604Z",
+  "actualizado": "2026-12-22T18:25:00.968Z",
   "steam": {
     "vanity": "Kiefer__",
     "steamid": "76561198955067379",
