@@ -812,9 +812,22 @@ window.DATOS = {
       "link": "https://store.steampowered.com/app/3717330/Yakuza_Kiwami",
       "tienda": "store.steampowered.com",
       "foto": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3717330/07bf98df23eb154febbf878a79ff02b915b6cc43/header.jpg?t=1796997636"
+    },
+    {
+      "id": "steam-422970",
+      "fuente": "steam",
+      "categoria": "juegos",
+      "nombre": "Devil Daggers",
+      "descripcion": "Devil Daggers is a fast-paced shooter that places you in an abyssal arena to face endless legions of demons.",
+      "nota": "",
+      "precio": 1024,
+      "moneda": "CLP",
+      "link": "https://store.steampowered.com/app/422970/Devil_Daggers",
+      "tienda": "store.steampowered.com",
+      "foto": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/422970/header.jpg?t=1724973461"
     }
   ],
-  "actualizado": "2026-12-22T18:25:00.968Z",
+  "actualizado": "2026-12-23T18:19:27.884Z",
   "steam": {
     "vanity": "Kiefer__",
     "steamid": "76561198955067379",
